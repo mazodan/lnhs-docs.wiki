@@ -5,9 +5,8 @@ This is a documentation for the lnhs-cms project. The full code will be disclose
 The logs will be documented, improvements will be summarized
 
 # Logs
-***
+
 
 
 # Code documentation
-***
 The documentation of the code will be referred to by the entity/object in the database.
