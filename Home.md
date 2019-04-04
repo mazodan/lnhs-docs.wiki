@@ -5,7 +5,7 @@ This is a documentation for the lnhs-cms project. The full code will be disclose
 The logs will be documented, improvements will be summarized
 
 # Logs
-
+[04-04-2019](https://github.com/mazodan/lnhs-docs/wiki/04-04-2019)
 
 
 # Code documentation
