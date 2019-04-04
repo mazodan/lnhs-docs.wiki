@@ -1,6 +1,6 @@
 Welcome to the lnhs-docs wiki!
 
-This is a documentation for the lnhs-cms project. The full code will be disclosed after payment of ₱2000 for the programmer and ₱2000 for the commission, with ₱4000 pesos in total.
+This is a documentation for the lnhs-cms project. The full code will be disclosed after tentative payment of ₱2000 for the programmer and ₱2000 for the commission, with ₱4000 pesos in total. Cost can be negotiated through the contractor, as no contract has been signed as of now.
 
 The logs will be documented, improvements will be summarized
 
