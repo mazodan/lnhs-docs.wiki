@@ -9,7 +9,8 @@ The logs will be documented, improvements will be summarized
 * Removed base_url() from log-in page. Should render the css layout
 
 # Logs
-[04-04-2019](https://github.com/mazodan/lnhs-docs/wiki/04-04-2019)
+* [04-04-2019](https://github.com/mazodan/lnhs-docs/wiki/04-04-2019)
+* [04-05-2019](https://github.com/mazodan/lnhs-docs/wiki/04-05-2019)
 
 
 # Code documentation
