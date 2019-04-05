@@ -14,4 +14,5 @@ The logs will be documented, improvements will be summarized
 
 # Code documentation
 The documentation of the code will be referred to by the entity/object in the database.
-[04-04-2019](https://github.com/mazodan/lnhs-docs/wiki/index.php)
+
+[index.php](https://github.com/mazodan/lnhs-docs/wiki/index.php)
